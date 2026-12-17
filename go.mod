@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/onsi/ginkgo/v2 v2.38.0
-	github.com/onsi/gomega v1.45.1
+	github.com/onsi/gomega v1.46.0
 	github.com/prometheus/client_golang v1.25.0
 	golang.org/x/sys v0.51.0
 	k8s.io/api v0.37.4
