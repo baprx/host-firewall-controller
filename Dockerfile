@@ -1,6 +1,6 @@
 # Build the manager binary
 # Override BASE_IMAGE to build from another registry, e.g. docker.io/library/golang:1.26
-ARG BASE_IMAGE=golang:1.27@sha256:69a66737734b5ce5a8fd0d5f4a6f2cfa052d4c5771d9617947b0603680551deb
+ARG BASE_IMAGE=golang:1.27@sha256:4e7a11d248b16260caa034237b6215aeafa85cb8014fd8617b09f3456fd332ad
 # Always run the builder stage on the build platform and cross-compile for the
 # target. CGO is disabled, so Go produces TARGETARCH binaries natively instead
 # of running the whole compile under QEMU emulation.
