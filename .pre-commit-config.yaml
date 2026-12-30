@@ -57,6 +57,6 @@ repos:
         files: ^charts/host-firewall-controller/(values\.yaml|rules\.schema\.yaml|\.schema\.yaml)$
 
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: v1.33.1
+    rev: v1.34.0
     hooks:
       - id: zizmor
